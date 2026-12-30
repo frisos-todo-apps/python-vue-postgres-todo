@@ -4,6 +4,14 @@
 ## Python
 https://www.python.org/
 
+### Setup
+
+```
+py -3 -m venv .venv
+.venv\Scripts\activate
+pip install Flask
+```
+
 ### Flask (REST API)
 https://flask.palletsprojects.com/en/2.0.x/
 
