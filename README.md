@@ -19,11 +19,11 @@ pip install Flask
 ### Run with Docker
 
 ```
-docker build -t python-vue-postgres-todo .
-docker run --rm -p 5000:5000 python-vue-postgres-todo
+docker compose up --build
 ```
 
 The server is available at http://localhost:5000.
+Stop it with `docker compose down`.
 
 
 ### Flask (REST API)
