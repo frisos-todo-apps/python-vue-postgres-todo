@@ -12,6 +12,11 @@ py -3 -m venv .venv
 pip install Flask
 ```
 
+### Run
+
+`python -m flask -A server run`
+
+
 ### Flask (REST API)
 https://flask.palletsprojects.com/en/2.0.x/
 
